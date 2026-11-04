@@ -122,6 +122,9 @@ process = customiseScoutingNanoDerived(process, "NANO")
 
 from PhysicsTools.PatFromScouting.scoutingToMiniAODDerivedCollections_cff import customiseScoutingNanoWithOfflineJets
 process = customiseScoutingNanoWithOfflineJets(process)
+
+from PhysicsTools.PatFromScouting.scoutingToMiniAODDerivedCollections_cff import customiseScoutingNanoWithGenVisTau
+process = customiseScoutingNanoWithGenVisTau(process)
 # End of customisation functions
 
 
