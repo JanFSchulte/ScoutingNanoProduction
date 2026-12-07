@@ -154,6 +154,10 @@ process = customiseScoutingNano(process)
 
 from PhysicsTools.PatFromScouting.scoutingToMiniAODDerivedCollections_cff import customiseScoutingNanoDerived
 process = customiseScoutingNanoDerived(process, "NANO")
+
+# drop the official scouting NanoAOD content the VVV analysis does not use
+from vvvScoutingNanoCustomisations import customiseScoutingNanoSlim
+process = customiseScoutingNanoSlim(process)
 # End of customisation functions
 
 
